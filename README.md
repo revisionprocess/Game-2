@@ -1,4 +1,6 @@
-# MushMash: Battle Royale 🍄
+# Game 2
+
+**MushMash: Battle Royale** 🍄
 
 A four-mushroom arcade platform fighter that runs in the browser. It's a single self-contained HTML file with no installs, accounts or downloads, and it works on desktop and mobile.
 
